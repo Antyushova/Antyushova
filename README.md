@@ -35,8 +35,7 @@ Master's student in Applied Genomics at ITMO University. Passionate about struct
 
 - **[ETL Pipeline for Enzyme Substrate Multi-label Classification](https://github.com/Antyushova/Data-engineering.git)**
 Developed a full-cycle ETL pipeline for preparing chemical descriptors for a multi-label classification task (EC1-EC6). The solution includes automated data extraction, data cleaning (handling sentinel values, log1p transformation for extreme outliers, removing duplicate/constant features), and data validation. The processed data is loaded into a PostgreSQL database. The project features a modular CLI-based architecture built with modern Python tooling.
-
-  *Stack: Python (pandas, numpy), PostgreSQL, ETL, Docker (optional), uv, Git*
+  *Stack: Python (pandas, numpy), PostgreSQL, uv, Git*
 
 - **CST3 Amyloidogenicity Assessment (Bachelor's Thesis)**  
   In silico study of the L68Q mutation in cystatin C (CST3), which causes hereditary cystatin C amyloid angiopathy. The analysis combined sequence-based amyloid prediction (PASTA 2.0, TANGO, WALTZ) with stability assessment of the monomer (3GAX) and dimer (1G96) using DUET, DynaMut2, mCSM, SDM, and FoldX.  
