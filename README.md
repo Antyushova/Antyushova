@@ -25,7 +25,7 @@ Master's student in Applied Genomics at ITMO University. Passionate about struct
   Structural bioinformatics project analyzing the MDM2–PMI peptide complex (PDB: 3LNZ). Performed structure preparation, relaxation, and protonation using PyRosetta. Calculated interface descriptors (dSASA, RSA, H-bonds, hydrophobic contacts) and estimated binding energy changes (ΔΔG) via alanine scanning. Results were validated against experimental literature data.  
   *Stack: Python, PyRosetta, PDBFixer, Jupyter Notebook*
 
-- **[OpenFF Ligand Parametrization Pipeline] (https://github.com/Antyushova/ligand-parametrization-openff)**
+- **[OpenFF Ligand Parametrization Pipeline](https://github.com/Antyushova/ligand-parametrization-openff)**  
   Developed a modular Python CLI pipeline for automated preparation of small-molecule ligands (ChEMBL) for molecular dynamics in GROMACS using the OpenFF (`openff-2.1.0`) force field. Implemented batch processing with error isolation and logging, atom-by-atom partial charge benchmarking (**Gasteiger** vs **AM1-BCC**), potential energy validation between OpenMM** and GROMACS topologies, and automated generation of interactive HTML reports with 2D structures and charge distribution plots.
 *Stack:* Python, RDKit, OpenFF Toolkit/Interchange, OpenMM, ParmEd, GROMACS, Jinja2, Chart.js
 
@@ -33,7 +33,7 @@ Master's student in Applied Genomics at ITMO University. Passionate about struct
   Assembled and annotated a bacterial genome as part of the ITMO Megaschool in Applied Genomics. Worked with NGS pipelines to process raw reads and produce a complete genome assembly.  
   *Stack: Linux (bash), FastQC, Trimmomatic, SPAdes, QUAST, Prokka*
 
-- **[ETL Pipeline for Enzyme Substrate Multi-label Classification](https://github.com/Antyushova/Data-engineering.git)**
+- **[ETL Pipeline for Enzyme Substrate Multi-label Classification](https://github.com/Antyushova/Data-engineering.git)**  
   Developed a full-cycle ETL pipeline for preparing chemical descriptors for a multi-label classification task (EC1-EC6). The solution includes automated data extraction, data cleaning (handling sentinel values, log1p transformation for extreme outliers, removing duplicate/constant features), and data validation. The processed data is loaded into a PostgreSQL database. The project features a modular CLI-based architecture built with modern Python tooling.
   *Stack: Python (pandas, numpy), PostgreSQL, uv, Git*
 
