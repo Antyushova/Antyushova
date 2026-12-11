@@ -26,7 +26,7 @@ Master's student in Applied Genomics at ITMO University. Passionate about struct
   *Stack: Python, PyRosetta, PDBFixer, Jupyter Notebook*
 
 - **[OpenFF Ligand Parametrization Pipeline] (https://github.com/Antyushova/ligand-parametrization-openff)**
-Developed a modular Python CLI pipeline for automated preparation of small-molecule ligands (ChEMBL) for molecular dynamics in GROMACS using the OpenFF (`openff-2.1.0`) force field. Implemented batch processing with error isolation and logging, atom-by-atom partial charge benchmarking (**Gasteiger** vs **AM1-BCC**), potential energy validation between OpenMM** and GROMACS topologies, and automated generation of interactive HTML reports with 2D structures and charge distribution plots.
+  Developed a modular Python CLI pipeline for automated preparation of small-molecule ligands (ChEMBL) for molecular dynamics in GROMACS using the OpenFF (`openff-2.1.0`) force field. Implemented batch processing with error isolation and logging, atom-by-atom partial charge benchmarking (**Gasteiger** vs **AM1-BCC**), potential energy validation between OpenMM** and GROMACS topologies, and automated generation of interactive HTML reports with 2D structures and charge distribution plots.
 *Stack:* Python, RDKit, OpenFF Toolkit/Interchange, OpenMM, ParmEd, GROMACS, Jinja2, Chart.js
 
 - **Bacterial Genome Assembly (ITMO Megaschool Project)**  
@@ -34,7 +34,7 @@ Developed a modular Python CLI pipeline for automated preparation of small-molec
   *Stack: Linux (bash), FastQC, Trimmomatic, SPAdes, QUAST, Prokka*
 
 - **[ETL Pipeline for Enzyme Substrate Multi-label Classification](https://github.com/Antyushova/Data-engineering.git)**
-Developed a full-cycle ETL pipeline for preparing chemical descriptors for a multi-label classification task (EC1-EC6). The solution includes automated data extraction, data cleaning (handling sentinel values, log1p transformation for extreme outliers, removing duplicate/constant features), and data validation. The processed data is loaded into a PostgreSQL database. The project features a modular CLI-based architecture built with modern Python tooling.
+  Developed a full-cycle ETL pipeline for preparing chemical descriptors for a multi-label classification task (EC1-EC6). The solution includes automated data extraction, data cleaning (handling sentinel values, log1p transformation for extreme outliers, removing duplicate/constant features), and data validation. The processed data is loaded into a PostgreSQL database. The project features a modular CLI-based architecture built with modern Python tooling.
   *Stack: Python (pandas, numpy), PostgreSQL, uv, Git*
 
 - **CST3 Amyloidogenicity Assessment (Bachelor's Thesis)**  
