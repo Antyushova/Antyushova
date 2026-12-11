@@ -25,9 +25,9 @@ Master's student in Applied Genomics at ITMO University. Passionate about struct
   Structural bioinformatics project analyzing the MDM2–PMI peptide complex (PDB: 3LNZ). Performed structure preparation, relaxation, and protonation using PyRosetta. Calculated interface descriptors (dSASA, RSA, H-bonds, hydrophobic contacts) and estimated binding energy changes (ΔΔG) via alanine scanning. Results were validated against experimental literature data.  
   *Stack: Python, PyRosetta, PDBFixer, Jupyter Notebook*
 
-- **[OpenFF Ligand Parametrization Pipeline](https://github.com/Antyushova/AntyushovaAA_biocad_chemnext-trainee-test-case)**  
-  Developed a Python pipeline for automated preparation of small molecules for molecular dynamics. The script reads ligands from an SDF file, preserves original coordinates, calculates partial charges (Gasteiger), and generates Gromacs-compatible topology (`topol.top`) and coordinate (`conf.gro`) files. Implemented batch processing with error isolation so that a single ligand failure does not interrupt the entire pipeline.  
-  *Stack: Python, RDKit, OpenFF Toolkit, ParmEd, Gromacs*
+- **[OpenFF Ligand Parametrization Pipeline] (https://github.com/Antyushova/ligand-parametrization-openff)**
+Developed a modular Python CLI pipeline for automated preparation of small-molecule ligands (ChEMBL) for molecular dynamics in GROMACS using the OpenFF (`openff-2.1.0`) force field. Implemented batch processing with error isolation and logging, atom-by-atom partial charge benchmarking (**Gasteiger** vs **AM1-BCC**), potential energy validation between OpenMM** and GROMACS topologies, and automated generation of interactive HTML reports with 2D structures and charge distribution plots.
+*Stack:* Python, RDKit, OpenFF Toolkit/Interchange, OpenMM, ParmEd, GROMACS, Jinja2, Chart.js
 
 - **Bacterial Genome Assembly (ITMO Megaschool Project)**  
   Assembled and annotated a bacterial genome as part of the ITMO Megaschool in Applied Genomics. Worked with NGS pipelines to process raw reads and produce a complete genome assembly.  
